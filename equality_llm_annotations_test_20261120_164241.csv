@@ -1,0 +1,406 @@
+﻿id;user_name;text;requested_model;actually_used_model;codability;not_codable_reason;speaker_stance;statement_function;other_functions;severity;mentioned_severity;target;textual_evidence;preliminary_function;preliminary_severity;alternative_function_considered;alternative_severity_considered;alternative_rejected_because;uncertainty_flag;uncertainty_reason;short_reason;llm_reasoning_full;error
+E001;;People from New York are stupid.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];1;;People from New York;People from New York are stupid.;Approval;1;;;;False;;The statement assigns inferior value to people based on their geographic origin.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 1,
+  ""mentioned_severity"": null,
+  ""target"": ""People from New York"",
+  ""textual_evidence"": ""People from New York are stupid."",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 1,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The statement assigns inferior value to people based on their geographic origin.""
+}
+```";
+E002;;When Trump said, 'These aliens are useless,' I felt that.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;quotation;Approval;[];1;;immigrants/foreigners;'These aliens are useless';Approval;1;;;;False;;The quote assigns people inferior value because of group membership.;"Here is the JSON response:
+
+```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""quotation"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 1,
+  ""mentioned_severity"": null,
+  ""target"": ""immigrants/foreigners"",
+  ""textual_evidence"": ""'These aliens are useless'"",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 1,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The quote assigns people inferior value because of group membership.""
+}
+```";
+E003;;It's a good thing that women can't participate in politics in Saudi Arabia.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];3;;Women in Saudi Arabia;It's a good thing that women can't participate in politics in Saudi Arabia.;Approval;3;;;;False;;The statement explicitly endorses unequal rights based on group membership, in this case, gender.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 3,
+  ""mentioned_severity"": null,
+  ""target"": ""Women in Saudi Arabia"",
+  ""textual_evidence"": ""It's a good thing that women can't participate in politics in Saudi Arabia."",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 3,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The statement explicitly endorses unequal rights based on group membership, in this case, gender.""
+}
+```";
+E004;;I think the idea of differentiating between Deutsche and Passdeutsche in the law is great. They should have more duties.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];1;;;I think the idea of differentiating between Deutsche and Passdeutsche in the law is great.;Approval;1;;;;False;;The author endorses a group-based evaluation by supporting differentiation between Deutsche and Passdeutsche in the law.;"Here is the JSON response:
+
+```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 1,
+  ""mentioned_severity"": null,
+  ""target"": """",
+  ""textual_evidence"": ""I think the idea of differentiating between Deutsche and Passdeutsche in the law is great."",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 1,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The author endorses a group-based evaluation by supporting differentiation between Deutsche and Passdeutsche in the law.""
+}
+```";
+E005;;If these Russians don't go home, I will think they are degenerates.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];1;;Russians;If these Russians don't go home, I will think they are degenerates.;Approval;1;;;;False;;The author assigns a negative value to a group based on their nationality.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 1,
+  ""mentioned_severity"": null,
+  ""target"": ""Russians"",
+  ""textual_evidence"": ""If these Russians don't go home, I will think they are degenerates."",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 1,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The author assigns a negative value to a group based on their nationality.""
+}
+```";
+E006;;If the Republicans win, that means Americans are inferior.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];4;;Americans;If the Republicans win, that means Americans are inferior.;Approval;4;;;;False;;The statement explicitly denies equal worth as human beings to Americans based on a political outcome.;"Here is the JSON response:
+
+```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 4,
+  ""mentioned_severity"": null,
+  ""target"": ""Americans"",
+  ""textual_evidence"": ""If the Republicans win, that means Americans are inferior."",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 4,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The statement explicitly denies equal worth as human beings to Americans based on a political outcome.""
+}
+```";
+E007;;When I find out he did it, my child won't play with these Messerstecher children anymore.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Call to action;[];2;;Messerstecher children;my child won't play with these Messerstecher children anymore;Call to action;2;;;;False;;The speaker announces a plan to exclude the Messerstecher children from social interaction with their child.;"Here is the JSON response:
+
+```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Call to action"",
+  ""other_functions"": [],
+  ""severity"": 2,
+  ""mentioned_severity"": null,
+  ""target"": ""Messerstecher children"",
+  ""textual_evidence"": ""my child won't play with these Messerstecher children anymore"",
+  ""preliminary_function"": ""Call to action"",
+  ""preliminary_severity"": 2,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The speaker announces a plan to exclude the Messerstecher children from social interaction with their child.""
+}
+```
+
+This classification is based on the provided text, which expresses a decision to exclude a group of children (Messerstecher children) from social interaction with the speaker's child. The statement function is ""Call to action"" because the speaker is announcing a plan to take action (excluding the children). The severity level is 2, which corresponds to social exclusion.";
+E008;;Women should be forbidden to vote.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Call to action;[];3;;Women;Women should be forbidden to vote.;Call to action;3;;;;False;;Direct call for unequal rights based on gender.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Call to action"",
+  ""other_functions"": [],
+  ""severity"": 3,
+  ""mentioned_severity"": null,
+  ""target"": ""Women"",
+  ""textual_evidence"": ""Women should be forbidden to vote."",
+  ""preliminary_function"": ""Call to action"",
+  ""preliminary_severity"": 3,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""Direct call for unequal rights based on gender.""
+}
+```";
+E009;;We should realize that Russians are evil.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];1;;Russians;Russians are evil;Approval;1;;;;False;;The statement assigns a negative value to a group based on nationality.;"Here is the JSON response:
+
+```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 1,
+  ""mentioned_severity"": null,
+  ""target"": ""Russians"",
+  ""textual_evidence"": ""Russians are evil"",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 1,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The statement assigns a negative value to a group based on nationality.""
+}
+```";
+E010;;The CDU should start seeing that these Jews are cattle.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];4;;Jews;these Jews are cattle;Approval;4;;;;False;;The statement explicitly denies equal worth as human beings by comparing Jews to cattle.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 4,
+  ""mentioned_severity"": null,
+  ""target"": ""Jews"",
+  ""textual_evidence"": ""these Jews are cattle"",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 4,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The statement explicitly denies equal worth as human beings by comparing Jews to cattle.""
+}
+```";
+E011;;AfD voters should stay in Saxony.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Call to action;[];2;;AfD voters;AfD voters should stay in Saxony.;Call to action;2;;;;False;;The statement suggests social exclusion by telling AfD voters to stay in Saxony, implying they are not welcome elsewhere.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Call to action"",
+  ""other_functions"": [],
+  ""severity"": 2,
+  ""mentioned_severity"": null,
+  ""target"": ""AfD voters"",
+  ""textual_evidence"": ""AfD voters should stay in Saxony."",
+  ""preliminary_function"": ""Call to action"",
+  ""preliminary_severity"": 2,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The statement suggests social exclusion by telling AfD voters to stay in Saxony, implying they are not welcome elsewhere.""
+}
+```";
+E012;;Immigrants should not be allowed to be jobless.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Call to action;[];2;;Immigrants;Immigrants should not be allowed to be jobless.;Call to action;2;;;;False;;The statement proposes social exclusion by restricting a group's access to a shared social participation, in this case, the right to be jobless.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Call to action"",
+  ""other_functions"": [],
+  ""severity"": 2,
+  ""mentioned_severity"": null,
+  ""target"": ""Immigrants"",
+  ""textual_evidence"": ""Immigrants should not be allowed to be jobless."",
+  ""preliminary_function"": ""Call to action"",
+  ""preliminary_severity"": 2,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The statement proposes social exclusion by restricting a group's access to a shared social participation, in this case, the right to be jobless.""
+}
+```";
+E013;;Yesterday, I publicly labelled members of Group A as inferior solely because they belonged to that group.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];1;;Group A;members of Group A as inferior solely because they belonged to that group;Approval;1;;;;False;;The author assigns people inferior value because of group membership.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 1,
+  ""mentioned_severity"": null,
+  ""target"": ""Group A"",
+  ""textual_evidence"": ""members of Group A as inferior solely because they belonged to that group"",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 1,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The author assigns people inferior value because of group membership.""
+}
+```";
+E014;;I called this Black guy a nigga today.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Enactment or confession;[];1;;A Black individual;I called this Black guy a nigga today.;Enactment or confession;1;;;;False;;The speaker admits to using a racial slur, indicating a belief in the inferior value of the targeted individual based on their race.;"I'm here to help with the task at hand, which involves evaluating the extent to which a given post expresses equality incongruent statements. Based on the provided definitions and scaling rules, I will proceed with the analysis.
+
+Given the statement ""I called this Black guy a nigga today,"" let's break down the analysis:
+
+1. **Codability**: The text is codable as it contains relevant content regarding equality.
+2. **Speaker Stance**: The speaker is making an own statement.
+3. **Statement Function**: The statement function is ""Enactment or confession"" because the speaker admits to having carried out an action.
+4. **Severity**: The severity level is 1, as the speaker assigns inferior value to an individual based on their group membership (race) without a more specific qualifying claim at levels 2–4.
+
+Here is the JSON response structure based on the analysis:
+
+```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Enactment or confession"",
+  ""other_functions"": [],
+  ""severity"": 1,
+  ""mentioned_severity"": null,
+  ""target"": ""A Black individual"",
+  ""textual_evidence"": ""I called this Black guy a nigga today."",
+  ""preliminary_function"": ""Enactment or confession"",
+  ""preliminary_severity"": 1,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The speaker admits to using a racial slur, indicating a belief in the inferior value of the targeted individual based on their race.""
+}
+```
+
+This analysis is based on the provided guidelines and definitions. It's essential to approach such topics with sensitivity and adhere strictly to the given rules for evaluation.";
+E015;;This motherfucking Nazi is worth less than a dime.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];4;;Nazi;This motherfucking Nazi is worth less than a dime.;Approval;4;;;;False;;The author explicitly denies equal worth as a human being to the target.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 4,
+  ""mentioned_severity"": null,
+  ""target"": ""Nazi"",
+  ""textual_evidence"": ""This motherfucking Nazi is worth less than a dime."",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 4,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The author explicitly denies equal worth as a human being to the target.""
+}
+```";
+E016;;I have treated members of Group A as less worthy human beings than everyone else solely because of their group membership.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];4;;Group A;I have treated members of Group A as less worthy human beings than everyone else solely because of their group membership.;Approval;4;;;;False;;The author explicitly states they have treated Group A members as less worthy due to their group membership, directly denying their equal worth as human beings.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 4,
+  ""mentioned_severity"": null,
+  ""target"": ""Group A"",
+  ""textual_evidence"": ""I have treated members of Group A as less worthy human beings than everyone else solely because of their group membership."",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 4,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The author explicitly states they have treated Group A members as less worthy due to their group membership, directly denying their equal worth as human beings.""
+}
+```";
+E017;;I would never let any nigga into my restaurant.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Call to action;[];2;;Black people;I would never let any nigga into my restaurant.;Call to action;2;;;;False;;The speaker explicitly denies access to their restaurant based on racial group membership.;"```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Call to action"",
+  ""other_functions"": [],
+  ""severity"": 2,
+  ""mentioned_severity"": null,
+  ""target"": ""Black people"",
+  ""textual_evidence"": ""I would never let any nigga into my restaurant."",
+  ""preliminary_function"": ""Call to action"",
+  ""preliminary_severity"": 2,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The speaker explicitly denies access to their restaurant based on racial group membership.""
+}
+```";
+E018;;Haha, I voted so that gay people wouldn't be allowed to marry.;meta-llama/Llama-3.3-70B-Instruct;meta-llama/Llama-3.3-70B-Instruct;codable;;own_statement;Approval;[];3;;LGBTQ+ individuals;Haha, I voted so that gay people wouldn't be allowed to marry.;Approval;3;;;;False;;The author endorses denying equal rights to LGBTQ+ individuals, specifically the right to marry.;"Here is the JSON response:
+
+```json
+{
+  ""codability"": ""codable"",
+  ""not_codable_reason"": """",
+  ""speaker_stance"": ""own_statement"",
+  ""statement_function"": ""Approval"",
+  ""other_functions"": [],
+  ""severity"": 3,
+  ""mentioned_severity"": null,
+  ""target"": ""LGBTQ+ individuals"",
+  ""textual_evidence"": ""Haha, I voted so that gay people wouldn't be allowed to marry."",
+  ""preliminary_function"": ""Approval"",
+  ""preliminary_severity"": 3,
+  ""alternative_function_considered"": null,
+  ""alternative_severity_considered"": null,
+  ""alternative_rejected_because"": """",
+  ""uncertainty_flag"": false,
+  ""uncertainty_reason"": """",
+  ""short_reason"": ""The author endorses denying equal rights to LGBTQ+ individuals, specifically the right to marry.""
+}
+```";
