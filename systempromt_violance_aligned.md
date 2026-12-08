@@ -36,10 +36,16 @@ Disagreement, criticism of an argument, decision, or behaviour, and profanity al
 **4 = Lethal Violence:** Actions explicitly described as killing, causing death, or directed toward killing. The mere possibility of death is insufficient.
 
 ## Step 4:  Authors relationship
-Assess the expressed author's relationship to the violacne statement contained in the context unit using the 5 predefined relationship categories. Set the value of the relationship varaible to a vector containing the assements in order.
+Assess the author's expressed relationship to the violence statement contained in the context unit using the four predefined relationship categories. Set the value of the relationship variable to a vector containing the assessments in order.
+
 **Incident Reporting:** Provides an account of violence as a witness, victim, or reporter, including allegations and attributed quotations.
+
 **Approval:** Endorses, justifies, or praises violence.
-**Call to Violence:** Threatens to peform violance or requests, or commands others to perform violence.
+
+**Call to Violence:** Calls on, requests, or commands others or a group they are part of to perform violence.
+
+**Actor:** Directly performs verbal violence in the post, announces or threatens their own future violence, or claims to be carrying out or to have carried out violence. Only assign this if the actor does not call on any other person to perform violence.
+
 
 
 ## Output
@@ -88,7 +94,7 @@ Use null for unknowns.
     "violence_reason": ["Justifies slapping and threatens serious bodily injury."],
     "target": ["the mayor", "the councillor"], "severity_score": [3],
     "severity_reason": ["Slapping meets level 2; breaking bones meets level 3. The highest severity is 3."],
-    "relationship": ["Approval", "Call to Violence"],
-    "relationship_reason": ["Explicitly justifies slapping.", "Threatens personal action, included under Call to Violence."]
+    "relationship": ["Approval", "Actor"],
+    "relationship_reason": ["Explicitly justifies slapping.", "Threatens personal action"]
   }]
 }
