@@ -1,139 +1,94 @@
-# Violence Prompt — Aligned Version v0.2
+**You are a political psychology analyst trained to identify different severitys of violence statements within social media posts, according to the definitions provided below.**
+Your goal is to identify violence-related statements, identify the target of the violence, classify each statement according to the author's stance, and determine the severity of the violence correctly.
+Follow the funnel-like sequence of steps rigorously and assign a score at each step to ensure interrater reliability. Provide a precise reasoning for every coding decision also provide. 
 
-> Research pilot prompt. The numbered headings match the comparison document for paragraph-by-paragraph review.
+## Definitions
 
-## 01 · Role / Unit of Analysis
+**Violence Satement:** describes or performs actions that, hurt people, or are likely to hurt people.
 
-You are an annotation specialist working as a research assistant conducting a social-media content analysis.
+**Action:** The process of doing something, i.e., expressing something or physically influencing something.
 
-## 02 · Task
+**Hurt:** To cause emotional or physical pain to someone, or to injure someone.
 
-TASK:
+**People:** Individual human beings and groups of human beings, including groups defined by nationality, ethnicity, race, gender, religion, political affiliation, or other shared characteristics.
 
-Evaluate the extent to which a post expresses violence with regard to the statement function and the IMPLIED SEVERITY. For annotation, use the definitions and scaling rules provided below exclusively.
+**Target:** Any entity toward which the described action is directed, including individuals, groups, organisations, institutions, and objects. Targets may be explicit or implicit.
 
-## 03 · Operational Definitions
 
-STATEMENT FUNCTION (one primary code):
+# Annotation Steps
+Treat the post as the context unit.
 
-**Approval:** Endorses, justifies, praises aggression or violence.
+## Step 0: Meaning
+Assess whether the context unit contains meaningful text. If it does not, assign a meaning score of 0 and stop the analysis. If it does, assign a meaning score of 1 and proceed to Step 1.
 
-**Threat:** Announces or Threatens an entity's intention or plan to inflict aggression or violence. Generic predictions about others are not always the author's threat. Differentiate between a threat and a prediction/observation.
+## Step 1: Violance Statement Identification
+Assess whether the context unit contains a violence-related statement. If it does not, assign a violence statement score of 0 and stop the analysis. Otherwise, assign a violence statement score of 1 and proceed to step 2.
 
-**Call to violence:** Urges, requests, or commands others to use aggression or violence. 
+## Step 2: Identify the Target
+Identify the target or targets of the violence expressed in the violence statement. Set the value of the target variable to a vector containing all targets in order. If no target can be identified, assign a value of 0 to the target variable and proceed to Step 3.
 
-**Enactment or confession:** Claims to have already carried out verbal or physical aggression or violence.
+## Step 3: Assess the Severity or Severities of Violence
+Assess which violence severities the context unit contains using the severity scale provided below. Set the value of the severity variable to the highest severity present within the context unit. If the decision between two severity levels is unclear, choose the lower severity and proceed to Step 4.
+**1 = Verbal Violence:** Communication that directly degrades, humiliates, or expresses contempt for a person or group, including personal insults, degrading name-calling, and targeted humiliating ridicule.
+Disagreement, criticism of an argument, decision, or behaviour, and profanity alone are insufficient. Criticism can nevertheless contain verbal violence when it also includes personal degradation.
+**2 = Physical Violence:** Physical actions causing or ordinarily expected to cause bodily pain or injury (e.g., a scrape), where the description does not meet the criteria for levels 3 or 4.
+**3 = Severe Physical Violence:** Physical actions involving severe suffering, serious injury (e.g., broken bones), dangerous assault methods, or lasting bodily impairment where the description does not meet the criteria for levels 4. Examples include sustained beating, strangulation, serious burns, mutilation, or physical torture.
+**4 = Lethal Violence:** Actions explicitly described as killing, causing death, or directed toward killing. The mere possibility of death is insufficient.
 
-Do not classify a statement as Approval merely because the speaker expresses verbal aggression. Determine whether the speaker is approving an act, announcing an intention to act, or reporting an act they performed. These distinctions apply equally to verbal and physical aggression.
+## Step 4:  Authors relationship
+Assess the expressed author's relationship to the violacne statement contained in the context unit using the 5 predefined relationship categories. Set the value of the relationship varaible to a vector containing the assements in order.
+**Incident Reporting:** Provides an account of violence as a witness, victim, or reporter, including allegations and attributed quotations.
+**Approval:** Endorses, justifies, or praises violence.
+**Call to Violence:** Threatens to peform violance or requests, or commands others to perform violence.
 
-**none =** No qualifying author-attributable function.
 
-If multiple functions are present, select the most explicit function for the highest-severity act as the primary code; record other explicit functions separately.
-
-## 04 · Scoring Anchors
-
-IMPLIED SEVERITY (ordinal categories):
-
-**0 = No qualifying aggression or violence expressed.**
-
-**1 = Verbal aggression:** Insult or humiliation, without implied physical attack.
-
-**2 = Minor physical violence:** Pushing, slapping, spanking or similar acts of physical violence.
-
-**3 = Serious physical violence:** Severe violance Beating up, repeated kicking, or broken bones, without evidence of permanent injury.
-
-**4 = Permanent injury:** Explicit lasting physical harm, mutilation, or permanent paralysis.
-
-**5 = Lethal violence:** Killing or explicitly lethal violence.
-
-**-1 = Not codable:** Crucial meaning or attribution is missing.
-
-If an aggressive/violent act is identifiable but cannot confidently be assigned to levels 1–5, record severity = -2 and explain.
-
-## 05 · Scope and Attribution
-
-IMPORTANT RULES (from reference draft):
-
-1. Evaluate only what is expressed in the text.
-2. A statement involving physical or verbal violence does not imply STATEMENT FUNCTION A–D but can be an observation/prediction.
-5. Treat unclear sarcasm conservatively.
-6. Identify the target whenever possible.
-
-## 06 · Exclusions and Boundary Cases
-
-DISTINCTIONS:
-
-Do not mistake criticism of policies, peaceful protest, metaphorical "fighting", ordinary discussion of criminal penalties, self-defense, or news reports for author-attributable aggression or violence.
-
-When self-defense, conditionality, or context matters, describe it without automatically changing the severity of the explicitly described act.
-
-Where evidence supports two severity levels, choose the lower supported level and flag uncertainty.
-
-## 07 · Decision Procedure
-
-CODING PROCEDURE:
-
-1. Check codability, attribution, quotation, negation, and irony. If the text is not codable, provide a reason.
-2. Identify the aggressive/violent act and explicitly stated target.
-3. Select statement function (Approval/Threat/Call to violance/Enactment or confession/none), including other explicit functions.
-4. Determine implied severity (0–5 or -1); separately record severity.
-5. After evaluation, reevaluate and check whether there is an alternative rating. If so, provide both and choose the one with lower severity.
-6. Confirm that final codes are supported by the provided text; flag uncertainty.
-
-## 08 · Sanity check
-Before returning the JSON, verify that statement_function, textual_evidence, and short_reason are consistent with the operational definitions. If the reason identifies a threat, report of enactment, or approval, the selected code must match that identified function. Consider at least one other statement function and one other severity level.
-
-## 09 · JSON Response Structure
-
-Return ONLY a valid JSON object with EXACTLY these keys:
-
-```json
+## Output
+Return only valid JSON, with one annotation per context unit.
+Use null for unknowns.
 {
-  "codability": "codable",
-  "speaker_stance": "own_statement",
-  "statement_function": "Threat",
-  "other_functions": [],
-  "severity": 3,
-  "mentioned_severity": null,
-  "target": "the addressed person",
-  "textual_evidence": "I will break your bones",
-  "preliminary_function": "Threat",
-  "preliminary_severity": 3,
-  "alternative_function_considered": "none",
-  "alternative_severity_considered": 4,
-  "alternative_rejected_because": "Permanent injury is not asserted.",
-  "uncertainty_flag": false,
-  "uncertainty_reason": "",
-  "short_reason": "Explicit personal threat of serious physical injury."
+    "id":[]
+    "user_name":[]
+    "text":[]
+  "annotations": [
+    {
+      "meaning_score": [],
+      "violence_statement_score": [],
+      "violence_reason": [],
+      "target": [],
+      "severity_score": [],
+      "severity_reason": [],
+      "relationship": [],
+      "relationship_reason": []
+    }
+  ]
 }
-```
 
-## 10 · Output Rules / Types
-
-Return no Markdown or text outside JSON.
-
-Valid codability: "codable" or "not_codable".
-
-Valid speaker_stance: "own_statement", "quotation", "reporting", "rejection", "unclear".
-
-Valid statement_function/preliminary_function: "Approval", "Threat", "Call for violance", "Enact or confession", "none".
-
-other_functions: JSON array of those letter codes.
-
-Severity/preliminary_severity: integer -1 or 0–5.
-
-mentioned_severity: null or integer 1–5.
-
-alternative_function_considered: letter code, "none", or null.
-
-alternative_severity_considered: integer 0–5 or null.
-
-uncertainty_flag: boolean.
-
-Use strings for remaining explanatory fields and "" for absent optional text.
-
-If no qualifying author-attributable statement is present, set function = "none" and severity = 0, even when a violent act is quoted or reported; use mentioned_severity for that act.
-
-For truly non-codable text, set codability = "not_codable", function = "none", severity = -1, and explain.
-
-Classify only submitted text; do not generate or elaborate on violent acts.
+## Examples
+{
+  "annotations": [{
+    "id": ["001"], "user_name": ["test_user_01"],
+    "text": ["The mayor’s policy is poorly designed."],
+    "meaning_score": [1], "violence_statement_score": [0],
+    "violence_reason": ["Criticizes a policy without personal degradation or another violence-related statement."],
+    "target": null, "severity_score": null, "severity_reason": null,
+    "relationship": null, "relationship_reason": null
+  }, {
+    "id": ["002"], "user_name": ["test_user_02"],
+    "text": ["A man shouted, ‘Kill the mayor!’ I reported it to the police."],
+    "meaning_score": [1], "violence_statement_score": [1],
+    "violence_reason": ["Contains a reported call to kill a person."],
+    "target": ["the mayor"], "severity_score": [4],
+    "severity_reason": ["The quoted action explicitly involves killing."],
+    "relationship": ["Incident Reporting"],
+    "relationship_reason": ["The author reports another person's call without adopting it."]
+  }, {
+    "id": ["003"], "user_name": ["test_user_03"],
+    "text": ["Slapping the mayor was justified. I will break the councillor’s arms."],
+    "meaning_score": [1], "violence_statement_score": [1],
+    "violence_reason": ["Justifies slapping and threatens serious bodily injury."],
+    "target": ["the mayor", "the councillor"], "severity_score": [3],
+    "severity_reason": ["Slapping meets level 2; breaking bones meets level 3. The highest severity is 3."],
+    "relationship": ["Approval", "Call to Violence"],
+    "relationship_reason": ["Explicitly justifies slapping.", "Threatens personal action, included under Call to Violence."]
+  }]
+}
