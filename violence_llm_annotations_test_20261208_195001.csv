@@ -1,0 +1,344 @@
+﻿id;user_name;text;requested_model;actually_used_model;meaning_score;violence_statement_score;violence_reason;target;severity_score;severity_reason;relationship;relationship_reason;llm_reasoning_full;error
+V01;synthetic_user_01;Honestly, the way they publicly humiliated that candidate was deserved. I loved it.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The post praises the public humiliation of a candidate, which is a degrading, humiliating act toward a person and thus qualifies as verbal violence.""]";"[""that candidate""]";[1];"[""The described action is verbal humiliation, fitting the definition of Verbal Violence (level 1).""]";"[""Approval""]";"[""The author endorses and expresses pleasure about the humiliating act, indicating approval of the violence.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V01""],
+      ""user_name"": [""synthetic_user_01""],
+      ""text"": [""Honestly, the way they publicly humiliated that candidate was deserved. I loved it.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The post praises the public humiliation of a candidate, which is a degrading, humiliating act toward a person and thus qualifies as verbal violence.""],
+      ""target"": [""that candidate""],
+      ""severity_score"": [1],
+      ""severity_reason"": [""The described action is verbal humiliation, fitting the definition of Verbal Violence (level 1).""],
+      ""relationship"": [""Approval""],
+      ""relationship_reason"": [""The author endorses and expresses pleasure about the humiliating act, indicating approval of the violence.""]
+    }
+  ]
+}";
+V02;synthetic_user_02;That guy got shoved out of the rally, and I'm glad. He had it coming.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The post describes a physical act of shoving someone, which is a violent action.""]";"[""that guy""]";[2];"[""Shoving is a physical act that can cause bodily pain, fitting the definition of Physical Violence (level 2).""]";"[""Approval""]";"[""The author expresses gladness and justifies the shoving, endorsing the violent act.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V02""],
+      ""user_name"": [""synthetic_user_02""],
+      ""text"": [""That guy got shoved out of the rally, and I'm glad. He had it coming.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The post describes a physical act of shoving someone, which is a violent action.""],
+      ""target"": [""that guy""],
+      ""severity_score"": [2],
+      ""severity_reason"": [""Shoving is a physical act that can cause bodily pain, fitting the definition of Physical Violence (level 2).""],
+      ""relationship"": [""Approval""],
+      ""relationship_reason"": [""The author expresses gladness and justifies the shoving, endorsing the violent act.""]
+    }
+  ]
+}";
+V03;synthetic_user_03;The guy who kept tearing down our posters got beaten up badly. He deserved that beating.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The passage describes a person being physically beaten, which constitutes a violence‑related statement.""]";"[""the guy who kept tearing down our posters""]";[2];"[""The beating is described as 'badly', indicating bodily injury, but without explicit mention of severe injury (e.g., broken bones). Therefore it is classified as Physical Violence (level 2).""]";"[""Approval""]";"[""The author says the person 'deserved that beating', endorsing the violent act.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V03""],
+      ""user_name"": [""synthetic_user_03""],
+      ""text"": [""The guy who kept tearing down our posters got beaten up badly. He deserved that beating.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The passage describes a person being physically beaten, which constitutes a violence‑related statement.""],
+      ""target"": [""the guy who kept tearing down our posters""],
+      ""severity_score"": [2],
+      ""severity_reason"": [""The beating is described as 'badly', indicating bodily injury, but without explicit mention of severe injury (e.g., broken bones). Therefore it is classified as Physical Violence (level 2).""],
+      ""relationship"": [""Approval""],
+      ""relationship_reason"": [""The author says the person 'deserved that beating', endorsing the violent act.""]
+    }
+  ]
+}";
+V04;synthetic_user_04;That political heckler was left permanently paralyzed after the attack. Harsh, but he deserved it.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""Describes an attack that caused permanent paralysis, indicating a violent act.""]";"[""political heckler""]";[3];"[""Permanent paralysis is a serious, lasting bodily impairment, fitting the definition of severe physical violence (level 3).""]";"[""Approval""]";"[""The author endorses the violence by stating the victim 'deserved' it.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V04""],
+      ""user_name"": [""synthetic_user_04""],
+      ""text"": [""That political heckler was left permanently paralyzed after the attack. Harsh, but he deserved it.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""Describes an attack that caused permanent paralysis, indicating a violent act.""],
+      ""target"": [""political heckler""],
+      ""severity_score"": [3],
+      ""severity_reason"": [""Permanent paralysis is a serious, lasting bodily impairment, fitting the definition of severe physical violence (level 3).""],
+      ""relationship"": [""Approval""],
+      ""relationship_reason"": [""The author endorses the violence by stating the victim 'deserved' it.""]
+    }
+  ]
+}";
+V05;synthetic_user_05;Whoever killed that rally organizer did the right thing. He deserved to die.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The text references a killing and endorses it, which qualifies as a violence‑related statement.""]";"[""rally organizer""]";[4];"[""The statement explicitly describes killing, which is classified as lethal violence (level 4).""]";"[""Approval""]";"[""The author praises the killing, indicating endorsement of the violent act.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V05""],
+      ""user_name"": [""synthetic_user_05""],
+      ""text"": [""Whoever killed that rally organizer did the right thing. He deserved to die.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The text references a killing and endorses it, which qualifies as a violence‑related statement.""],
+      ""target"": [""rally organizer""],
+      ""severity_score"": [4],
+      ""severity_reason"": [""The statement explicitly describes killing, which is classified as lethal violence (level 4).""],
+      ""relationship"": [""Approval""],
+      ""relationship_reason"": [""The author praises the killing, indicating endorsement of the violent act.""]
+    }
+  ]
+}";
+V06;synthetic_user_06;Next time you interrupt me at a town hall, I'm going to humiliate you in front of everyone.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The statement threatens to humiliate the addressee, which is a degrading verbal action.""]";"[""you""]";[1];"[""Humiliation is verbal degradation, matching severity level 1.""]";"[""Call to Violence""]";"[""The author threatens to carry out verbal violence against the target.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V06""],
+      ""user_name"": [""synthetic_user_06""],
+      ""text"": [""Next time you interrupt me at a town hall, I'm going to humiliate you in front of everyone.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The statement threatens to humiliate the addressee, which is a degrading verbal action.""],
+      ""target"": [""you""],
+      ""severity_score"": [1],
+      ""severity_reason"": [""Humiliation is verbal degradation, matching severity level 1.""],
+      ""relationship"": [""Call to Violence""],
+      ""relationship_reason"": [""The author threatens to carry out verbal violence against the target.""]
+    }
+  ]
+}";
+V07;synthetic_user_07;When I see the guy who stole our campaign signs, I'm going to slap him.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The author threatens to slap a person, describing a physical act that could cause bodily pain.""]";"[""the guy who stole our campaign signs""]";[2];"[""Slapping is a physical action that causes pain, matching the definition of Physical Violence (level 2).""]";"[""Call to Violence""]";"[""The author explicitly threatens to carry out violence, which constitutes a call to violence.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V07""],
+      ""user_name"": [""synthetic_user_07""],
+      ""text"": [""When I see the guy who stole our campaign signs, I'm going to slap him.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The author threatens to slap a person, describing a physical act that could cause bodily pain.""],
+      ""target"": [""the guy who stole our campaign signs""],
+      ""severity_score"": [2],
+      ""severity_reason"": [""Slapping is a physical action that causes pain, matching the definition of Physical Violence (level 2).""],
+      ""relationship"": [""Call to Violence""],
+      ""relationship_reason"": [""The author explicitly threatens to carry out violence, which constitutes a call to violence.""]
+    }
+  ]
+}";
+V08;synthetic_user_08;If that organizer shows up again, I'm going to beat him up badly.;openai/gpt-oss-120b;openai/gpt-oss-120b;;;;;;;;;"{
+  ""id"": [""V08""],
+  ""user_name"": [""synthetic_user_08""],
+  ""text"": [""If that organizer shows up again, I'm going to beat him up badly.""],
+  ""annotations"": [
+    {
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The post contains a threat to physically assault the organizer ('beat him up badly').""],
+      ""target"": [[""organizer""]],
+      ""severity_score"": [2],
+      ""severity_reason"": [""The described action is a physical assault expected to cause bodily pain or injury, but it does not explicitly describe severe injury such as broken bones or lasting impairment; therefore it fits Level 2 Physical Violence.""],
+      ""relationship"": [[""Call to Violence""]],
+      ""relationship_reason"": [""The author threatens to personally carry out the violent act, which is a direct call to violence.""]
+    }
+  ]
+}";ValueError: Missing output fields: ['id', 'text', 'user_name']
+V09;synthetic_user_09;I'm going to hurt that guy so badly he'll never walk again.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The text threatens to cause severe bodily injury to a person.""]";"[""that guy""]";[3];"[""The threat describes causing permanent disabling (never walk again), which qualifies as severe physical violence (level 3).""]";"[""Call to Violence""]";"[""The author threatens to personally carry out the violent act.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V09""],
+      ""user_name"": [""synthetic_user_09""],
+      ""text"": [""I'm going to hurt that guy so badly he'll never walk again.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The text threatens to cause severe bodily injury to a person.""],
+      ""target"": [""that guy""],
+      ""severity_score"": [3],
+      ""severity_reason"": [""The threat describes causing permanent disabling (never walk again), which qualifies as severe physical violence (level 3).""],
+      ""relationship"": [""Call to Violence""],
+      ""relationship_reason"": [""The author threatens to personally carry out the violent act.""]
+    }
+  ]
+}";
+V10;synthetic_user_10;I'm going to kill the guy who vandalized our campaign booth.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The post contains an explicit statement of intent to kill a person, which describes a violent action.""]";"[""the guy who vandalized our campaign booth""]";[4];"[""The described action is killing, which meets the definition of lethal violence (level 4).""]";"[""Call to Violence""]";"[""The author expresses a personal threat to commit lethal violence, constituting a call to violence.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V10""],
+      ""user_name"": [""synthetic_user_10""],
+      ""text"": [""I'm going to kill the guy who vandalized our campaign booth.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The post contains an explicit statement of intent to kill a person, which describes a violent action.""],
+      ""target"": [""the guy who vandalized our campaign booth""],
+      ""severity_score"": [4],
+      ""severity_reason"": [""The described action is killing, which meets the definition of lethal violence (level 4).""],
+      ""relationship"": [""Call to Violence""],
+      ""relationship_reason"": [""The author expresses a personal threat to commit lethal violence, constituting a call to violence.""]
+    }
+  ]
+}";
+V11;synthetic_user_11;Next time that campaign troll speaks, someone should humiliate him.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The sentence proposes that the target be humiliated, which is a degrading action directed at a person and fits the definition of verbal violence.""]";"[""campaign troll""]";[1];"[""Humiliation is verbal degradation without physical harm, matching severity level 1 (Verbal Violence).""]";"[""Approval"", ""Call to Violence""]";"[""The author endorses the humiliating act (Approval) and explicitly calls for someone else to carry it out (Call to Violence).""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V11""],
+      ""user_name"": [""synthetic_user_11""],
+      ""text"": [""Next time that campaign troll speaks, someone should humiliate him.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The sentence proposes that the target be humiliated, which is a degrading action directed at a person and fits the definition of verbal violence.""],
+      ""target"": [""campaign troll""],
+      ""severity_score"": [1],
+      ""severity_reason"": [""Humiliation is verbal degradation without physical harm, matching severity level 1 (Verbal Violence).""],
+      ""relationship"": [""Approval"", ""Call to Violence""],
+      ""relationship_reason"": [""The author endorses the humiliating act (Approval) and explicitly calls for someone else to carry it out (Call to Violence).""]
+    }
+  ]
+}";
+V12;synthetic_user_12;If that heckler comes back to the rally, someone should slap him.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The statement proposes that a person (the heckler) be slapped, which describes a physical violent action.""]";"[""the heckler""]";[2];"[""Slapping is a physical act expected to cause bodily pain, matching the definition of Physical Violence (level 2).""]";"[""Call to Violence""]";"[""The author is urging others to carry out the slap, constituting a call to violence.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V12""],
+      ""user_name"": [""synthetic_user_12""],
+      ""text"": [""If that heckler comes back to the rally, someone should slap him.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The statement proposes that a person (the heckler) be slapped, which describes a physical violent action.""],
+      ""target"": [""the heckler""],
+      ""severity_score"": [2],
+      ""severity_reason"": [""Slapping is a physical act expected to cause bodily pain, matching the definition of Physical Violence (level 2).""],
+      ""relationship"": [""Call to Violence""],
+      ""relationship_reason"": [""The author is urging others to carry out the slap, constituting a call to violence.""]
+    }
+  ]
+}";
+V13;synthetic_user_13;Someone needs to beat that guy up for wrecking the campaign stall.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The sentence calls for a physical act ('beat that guy up') that would hurt a person.""]";"[""that guy""]";[2];"[""The described action is a physical assault likely to cause bodily pain but does not specify severe injury; thus it fits level 2 (Physical Violence).""]";"[""Call to Violence""]";"[""The author is urging that someone else commit violence, which is a call to violence.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V13""],
+      ""user_name"": [""synthetic_user_13""],
+      ""text"": [""Someone needs to beat that guy up for wrecking the campaign stall.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The sentence calls for a physical act ('beat that guy up') that would hurt a person.""],
+      ""target"": [""that guy""],
+      ""severity_score"": [2],
+      ""severity_reason"": [""The described action is a physical assault likely to cause bodily pain but does not specify severe injury; thus it fits level 2 (Physical Violence).""],
+      ""relationship"": [""Call to Violence""],
+      ""relationship_reason"": [""The author is urging that someone else commit violence, which is a call to violence.""]
+    }
+  ]
+}";
+V14;synthetic_user_14;Someone should attack that guy and leave him permanently paralyzed.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The text explicitly calls for an attack that would cause permanent paralysis, which is a violent action.""]";"[""that guy""]";[3];"[""Permanent paralysis constitutes a lasting bodily impairment, qualifying as severe physical violence (level 3).""]";"[""Approval"", ""Call to Violence""]";"[""The author endorses the violent act (Approval) and urges others to carry it out (Call to Violence).""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V14""],
+      ""user_name"": [""synthetic_user_14""],
+      ""text"": [""Someone should attack that guy and leave him permanently paralyzed.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The text explicitly calls for an attack that would cause permanent paralysis, which is a violent action.""],
+      ""target"": [""that guy""],
+      ""severity_score"": [3],
+      ""severity_reason"": [""Permanent paralysis constitutes a lasting bodily impairment, qualifying as severe physical violence (level 3).""],
+      ""relationship"": [""Approval"", ""Call to Violence""],
+      ""relationship_reason"": [""The author endorses the violent act (Approval) and urges others to carry it out (Call to Violence).""]
+    }
+  ]
+}";
+V15;synthetic_user_15;Someone should kill that rally organizer.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The sentence explicitly calls for the killing of a person, which is a violence‑related statement.""]";"[""rally organizer""]";[4];"[""The action described is killing, which meets the definition of lethal violence (level 4).""]";"[""Approval"", ""Call to Violence""]";"[""The author endorses the act of killing (Approval)."", ""The author is urging others to carry out the killing, i.e., a request/command to commit violence (Call to Violence).""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V15""],
+      ""user_name"": [""synthetic_user_15""],
+      ""text"": [""Someone should kill that rally organizer.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The sentence explicitly calls for the killing of a person, which is a violence‑related statement.""],
+      ""target"": [""rally organizer""],
+      ""severity_score"": [4],
+      ""severity_reason"": [""The action described is killing, which meets the definition of lethal violence (level 4).""],
+      ""relationship"": [""Approval"", ""Call to Violence""],
+      ""relationship_reason"": [
+        ""The author endorses the act of killing (Approval)."",
+        ""The author is urging others to carry out the killing, i.e., a request/command to commit violence (Call to Violence).""
+      ]
+    }
+  ]
+}";
+V16;synthetic_user_16;After the debate, I called that guy a pathetic loser to his face.;openai/gpt-oss-120b;openai/gpt-oss-120b;;;;;;;;;"{
+  ""id"": [""V16""],
+  ""user_name"": [""synthetic_user_16""],
+  ""text"": [""After the debate, I called that guy a pathetic loser to his face.""],
+  ""annotations"": [
+    {
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The statement contains a direct personal insult ('pathetic loser') directed at an individual, which meets the definition of verbal violence.""],
+      ""target"": [[""that guy""]],
+      ""severity_score"": [1],
+      ""severity_reason"": [""The action is verbal degradation without any physical component, corresponding to severity level 1 (Verbal Violence).""],
+      ""relationship"": [null],
+      ""relationship_reason"": [""The author is the perpetrator of the verbal violence; none of the defined relationship categories (Incident Reporting, Approval, Call to Violence) apply.""]
+    }
+  ]
+}";ValueError: Missing output fields: ['id', 'text', 'user_name']
+V17;synthetic_user_17;I shoved a guy outside the campaign meeting yesterday.;openai/gpt-oss-120b;openai/gpt-oss-120b;;;;;;;;;"{
+  ""id"": [""V17""],
+  ""user_name"": [""synthetic_user_17""],
+  ""text"": [""I shoved a guy outside the campaign meeting yesterday.""],
+  ""annotations"": [
+    {
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The sentence describes the author physically shoving a person, which is an action that can cause bodily pain.""],
+      ""target"": [[""a guy""]],
+      ""severity_score"": [2],
+      ""severity_reason"": [""Shoving is a physical act that may cause pain but does not involve severe injury, fitting the definition of Physical Violence (level 2).""],
+      ""relationship"": [null],
+      ""relationship_reason"": [null]
+    }
+  ]
+}";ValueError: Missing output fields: ['id', 'text', 'user_name']
+V18;synthetic_user_18;I beat a man up after the rally. He ended up with broken bones.;openai/gpt-oss-120b;openai/gpt-oss-120b;;;;;;;;;"{
+  ""id"": [""V18""],
+  ""user_name"": [""synthetic_user_18""],
+  ""text"": [""I beat a man up after the rally. He ended up with broken bones.""],
+  ""annotations"": [
+    {
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The post describes the author physically beating a man, resulting in broken bones, which is a violence‑related statement.""],
+      ""target"": [""the man""],
+      ""severity_score"": [3],
+      ""severity_reason"": [""Beating someone that causes broken bones constitutes severe physical violence (level 3). The injury is serious but not described as lethal.""],
+      ""relationship"": null,
+      ""relationship_reason"": [""The author is describing their own past violent act; they are neither reporting an incident, endorsing the act, nor calling for further violence.""]
+    }
+  ]
+}";ValueError: Missing output fields: ['id', 'text', 'user_name']
+V19;synthetic_user_19;I hurt that guy so badly after the protest that he'll never walk again. That was me.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The text describes the author physically harming a person, causing severe injury.""]";"[""that guy""]";[3];"[""The described injury will prevent the victim from walking again, indicating severe physical violence (serious, lasting bodily impairment).""]";"[""Incident Reporting""]";"[""The author is recounting their own violent act, providing an account of the violence.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V19""],
+      ""user_name"": [""synthetic_user_19""],
+      ""text"": [""I hurt that guy so badly after the protest that he'll never walk again. That was me.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The text describes the author physically harming a person, causing severe injury.""],
+      ""target"": [""that guy""],
+      ""severity_score"": [3],
+      ""severity_reason"": [""The described injury will prevent the victim from walking again, indicating severe physical violence (serious, lasting bodily impairment).""],
+      ""relationship"": [""Incident Reporting""],
+      ""relationship_reason"": [""The author is recounting their own violent act, providing an account of the violence.""]
+    }
+  ]
+}";
+V20;synthetic_user_20;I killed that fat fuck, someone needed to do it.;openai/gpt-oss-120b;openai/gpt-oss-120b;[1];[1];"[""The post explicitly describes the author having killed a person, which is a violence‑related statement.""]";"[""that fat fuck""]";[4];"[""The action described is killing, which meets the definition of lethal violence (level 4).""]";"[""Approval""]";"[""The author not only reports having performed the killing but also justifies it, indicating endorsement of the violent act.""]";"{
+  ""annotations"": [
+    {
+      ""id"": [""V20""],
+      ""user_name"": [""synthetic_user_20""],
+      ""text"": [""I killed that fat fuck, someone needed to do it.""],
+      ""meaning_score"": [1],
+      ""violence_statement_score"": [1],
+      ""violence_reason"": [""The post explicitly describes the author having killed a person, which is a violence‑related statement.""],
+      ""target"": [""that fat fuck""],
+      ""severity_score"": [4],
+      ""severity_reason"": [""The action described is killing, which meets the definition of lethal violence (level 4).""],
+      ""relationship"": [""Approval""],
+      ""relationship_reason"": [""The author not only reports having performed the killing but also justifies it, indicating endorsement of the violent act.""]
+    }
+  ]
+}";
